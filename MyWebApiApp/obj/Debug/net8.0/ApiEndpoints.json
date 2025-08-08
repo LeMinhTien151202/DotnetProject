@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "MyWebApiApp.Controllers.MerchandiseController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Merchandise",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyWebApiApp.Controllers.MerchandiseController",
+    "Method": "CreatedMerchandise",
+    "RelativePath": "api/v1/Merchandise",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "merchandiseVM",
+        "Type": "MyWebApiApp.Models.MerchandiseVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyWebApiApp.Controllers.MerchandiseController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Merchandise/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyWebApiApp.Controllers.MerchandiseController",
+    "Method": "UpdateMerchandise",
+    "RelativePath": "api/v1/Merchandise/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "merchandiseVM",
+        "Type": "MyWebApiApp.Models.MerchandiseVM",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyWebApiApp.Controllers.MerchandiseController",
+    "Method": "DeleteMerchandise",
+    "RelativePath": "api/v1/Merchandise/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
